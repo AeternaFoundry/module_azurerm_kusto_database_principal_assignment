@@ -110,7 +110,7 @@ EOT
         contains(["App", "Group", "User"], v.principal_type)
       )
     ])
-    error_message = "must be one of: App, Group, User"
+    error_message = "must be one of: \"App\", \"Group\", \"User\""
   }
   validation {
     condition = alltrue([
@@ -118,7 +118,7 @@ EOT
         contains(["Admin", "Ingestor", "Monitor", "UnrestrictedViewer", "User", "Viewer"], v.role)
       )
     ])
-    error_message = "must be one of: Admin, Ingestor, Monitor, UnrestrictedViewer, User, Viewer"
+    error_message = "must be one of: \"Admin\", \"Ingestor\", \"Monitor\", \"UnrestrictedViewer\", \"User\", \"Viewer\""
   }
 }
 
